@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+/* BODY CENTER */
+body {
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* NAV */
+nav {
+    display:flex;
+    justify-content:center;
+    background:#333;
+}
+
+nav a {
+    color:white;
+    padding:14px 20px;
+    text-decoration:none;
+}
+
+nav a:hover {
+    background:red;
+}
+
+/* CENTER CONTAINER */
+.container {
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+.form-box {
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* TITLE */
+.form-box h2 {
+    margin-bottom:20px;
+}
+
+/* INPUTS */
+input, textarea {
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+}
+
+/* FOCUS EFFECT */
+input:focus, textarea:focus {
+    border-color:#74ebd5;
+    box-shadow:0 0 5px #74ebd5;
+}
+
+/* BUTTON */
+button {
+    width:100%;
+    padding:12px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover {
+    background:red;
+}
+
+/* EXTRA INFO */
+.info {
+    margin-top:20px;
+    font-size:14px;
+    color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cars.html">Cars</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h2>Contact Us 📞</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="info">
+            <p>📧 Email: carworld@email.com</p>
+            <p>📱 Phone: +91 9876543210</p>
+            <p>📍 Location: India</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+    </html>

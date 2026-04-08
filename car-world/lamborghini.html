@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lamborghini</title>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    display:flex;
+    justify-content:center;
+    background:#111;
+    position:fixed;
+    width:100%;
+    z-index:10;
+}
+nav a {
+    color:white;
+    padding:15px 20px;
+    text-decoration:none;
+}
+nav a:hover { background:#333; }
+
+/* HERO */
+.main {
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1502877338535-766e1452684a");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* GLASS CARD */
+.content {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    padding:40px;
+    border-radius:15px;
+    max-width:500px;
+    color:white;
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+/* TEXT */
+.content h1 { font-size:45px; }
+.content p { color:#ddd; margin:8px 0; }
+
+.price {
+    font-size:26px;
+    color:#00ff88;
+    margin-top:15px;
+}
+
+/* BUTTON */
+button {
+    margin-top:20px;
+    padding:12px 25px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover {
+    background:red;
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cars.html">Cars</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="main">
+    <div class="content">
+        <h1>Lamborghini</h1>
+        <p>Ultimate supercar with extreme speed and luxury.</p>
+
+        <p>Engine: V12</p>
+        <p>Top Speed: 350 km/h</p>
+        <p>0-100 km/h: 2.9 sec</p>
+        <p>Fuel Type: Petrol</p>
+
+        <div class="price">₹3 Crore</div>
+
+        <a href="cars.html"><button>⬅ Back to Cars</button></a>
+    </div>
+</div>
+
+</body>
+</html>

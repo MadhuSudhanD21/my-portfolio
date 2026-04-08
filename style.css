@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* Navbar */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #1e3a8a, #0f172a);
+    padding: 0 80px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 320px;
+    border-radius: 20px;
+}
+
+.content {
+    flex: 1;
+    text-align: right;
+}
+
+.content h1 {
+    font-size: 55px;
+}
+
+/* ABOUT */
+#about {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.about-title {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #60a5fa;
+}
+
+.about-content p {
+    margin: 12px 0;
+}
+
+.line1 { color: #e2e8f0; }
+.line2 { color: #93c5fd; }
+.line3 { color: #60a5fa; }
+.line4 { color: #38bdf8; }
+.line5 { color: #22c55e; }
+
+/* PROJECTS */
+.project-title {
+    text-align: center;
+    color: #60a5fa;
+    margin-bottom: 40px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #1e293b;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* CONTACT */
+#contact {
+    padding: 80px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        text-align: center;
+    }
+}
+
+.content button {
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: linear-gradient(45deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.content button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+    background: linear-gradient(45deg, #2563eb, #1d4ed8);
+}
+
+/* CONTACT SECTION */
+#contact {
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 35px;
+    color: #60a5fa;
+    margin-bottom: 40px;
+}
+
+/* CENTER CONTAINER */
+.contact-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* CARD */
+.contact-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* INPUTS */
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* BUTTON */
+.contact-card button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #3b82f6, #2563eb);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(59,130,246,0.4);
+}
+
+/* INFO */
+.contact-info {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #cbd5f5;
+}

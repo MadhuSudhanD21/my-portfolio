@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BMW M4</title>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+nav {
+    display:flex;
+    justify-content:center;
+    background:#111;
+    position:fixed;
+    width:100%;
+    z-index:10;
+}
+nav a {
+    color:white;
+    padding:15px 20px;
+    text-decoration:none;
+}
+nav a:hover {
+    background:#333;
+}
+
+/* HERO SECTION */
+.main {
+    height:100vh;
+
+    /* DARK OVERLAY + IMAGE */
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpS2adElnxAl9Yo0ruTOIl7N0iftndOA0R3n2EyDpvfORIZX6ColNG0rlSKfRIdWJfgaV6ntqdPttr9ZQ3C-W_Sckc4kAqgbC_Z6znLec&s=10");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+/* GLASS CARD */
+.content {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    max-width:500px;
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    color:white;
+}
+
+/* TEXT */
+.content h1 {
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.content p {
+    font-size:18px;
+    margin:8px 0;
+    color:#ddd;
+}
+
+/* PRICE */
+.price {
+    font-size:26px;
+    font-weight:bold;
+    color:#00ff88;
+    margin-top:15px;
+}
+
+/* BUTTON */
+button {
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:16px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover {
+    background:red;
+    transform:scale(1.05);
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="cars.html">Cars</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="main">
+    <div class="content">
+        <h1>BMW M4</h1>
+        <p>High performance luxury sports car with aggressive design.</p>
+
+        <p>Engine: 3.0L Twin Turbo</p>
+        <p>Top Speed: 250 km/h</p>
+        <p>0-100 km/h: 3.9 sec</p>
+        <p>Fuel Type: Petrol</p>
+
+        <div class="price">₹1.5 Crore</div>
+
+        <a href="cars.html">
+            <button>⬅ Back to Cars</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
